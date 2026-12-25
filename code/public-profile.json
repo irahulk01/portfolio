@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-13",
+  "profile": {
+    "name": "Rahul Kumar",
+    "headline": "Software Engineer",
+    "location": "Kolkata, West Bengal, India",
+    "website": "https://irahulks.com/",
+    "summary": "Kolkata-based software engineer specializing in React, TypeScript, and Next.js. His LinkedIn About preview reports 4.5+ years of experience building scalable, data-intensive applications. His portfolio résumé lists his current role as React Developer at Pixel Consultancy, starting in July 2025.",
+    "skills": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Redux",
+      "Tailwind CSS",
+      "Material UI",
+      "Node.js",
+      "Git"
+    ]
+  },
+  "experience": [
+    {
+      "company": "Pixel Consultancy",
+      "chapter": {
+        "stop": "Kolkata",
+        "place": "Kolkata, India",
+        "title": "Kolkata, today",
+        "story": "I live in Kolkata and build React applications at Pixel Consultancy. I wanted to bring a little of this city into my portfolio, from the yellow taxis along the river to the lights of Howrah Bridge at dusk.",
+        "detail": "Howrah Bridge · Hooghly River"
+      },
+      "role": "React Developer",
+      "start": "2025-07",
+      "end": null,
+      "logo": "/companies/pixelConsultancy.png"
+    },
+    {
+      "company": "Aggregate Intelligence",
+      "chapter": {
+        "stop": "Home",
+        "place": "Work from home",
+        "title": "Mapping Canada from home",
+        "story": "My desk had changed. I was back home with just a MacBook Air M2. At Aggregate Intelligence, I worked on StorTrack’s map interface in React, helping people explore storage locations and caravan sites in Canada.",
+        "detail": "MacBook Air M2 · StorTrack"
+      },
+      "role": "React Developer",
+      "start": "2024-06",
+      "end": "2025-06",
+      "logo": "/companies/aiLogo.png"
+    },
+    {
+      "company": "Pando India Software Consultants",
+      "chapter": {
+        "stop": "Noida",
+        "place": "Noida, Delhi NCR",
+        "title": "A change of view",
+        "story": "When I moved to Noida, I switched from backend development to frontend engineering. At Pando, I started working directly on the screens and interactions people use every day.",
+        "detail": "Delhi Metro · Noida skyline"
+      },
+      "role": "Frontend Developer",
+      "start": "2022-09",
+      "end": "2024-06",
+      "logo": "/companies/pandoLogo.png"
+    },
+    {
+      "company": "NMS Games Private Ltd",
+      "chapter": {
+        "stop": "Home",
+        "place": "Work from home",
+        "title": "Behind the game",
+        "story": "I worked from home on an HP laptop, with a separate keyboard and coffee close by. At NMS Games, I built backend systems for mobile games. My work happened on the laptop, but the experience was in someone’s hands.",
+        "detail": "HP laptop · Android"
+      },
+      "role": "Backend Developer",
+      "start": "2021-11",
+      "end": "2022-07",
+      "logo": "/companies/nmsGames.jpeg"
+    },
+    {
+      "company": "Fynd Shopsense",
+      "role": "Full Stack Developer Trainee",
+      "start": "2021-08",
+      "end": "2021-10",
+      "logo": "/companies/fynd.png"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Technology",
+      "school": "Bengal College of Engineering and Technology, Durgapur",
+      "start": "2016-08",
+      "end": "2020-07",
+      "university": "Maulana Abul Kalam Azad University of Technology"
+    },
+    {
+      "degree": "Higher Secondary (12th)",
+      "school": "Badri Narayan Saha DAV Public School",
+      "university": "CBSE",
+      "end": "2015"
+    },
+    {
+      "degree": "Secondary (10th)",
+      "school": "Badri Narayan Saha DAV Public School",
+      "university": "CBSE",
+      "end": "2013"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Self-storage discovery platform",
+      "summary": "Location-based search for household storage.",
+      "features": [
+        "Helps users discover self-storage options near a location.",
+        "Makes the map part of the discovery experience, with an emphasis on performance and usability."
+      ],
+      "technologies": ["JavaScript", "React", "Mapbox.js", "Material UI"],
+      "sourceUrl": "https://irahulks.com/work"
+    },
+    {
+      "name": "Earning Beats",
+      "summary": "Stock-market analysis for portfolio managers.",
+      "features": [
+        "Presents market data for analysis in a web application.",
+        "Supports portfolio managers as they evaluate trading decisions for clients."
+      ],
+      "technologies": ["React", "TypeScript", "TanStack Query", "Tailwind CSS"],
+      "sourceUrl": "https://irahulks.com/work"
+    },
+    {
+      "name": "Zamplia",
+      "summary": "Online survey platform with multiple audience vendors.",
+      "features": [
+        "Connects the survey platform to multiple vendors to reach different audiences.",
+        "Supports audience selection by age, qualifications, and other criteria."
+      ],
+      "technologies": ["HTML", "CSS", "JavaScript", "React"],
+      "sourceUrl": "https://irahulks.com/work"
+    },
+    {
+      "name": "Game Dashboard",
+      "summary": "React migration for a game administration dashboard.",
+      "features": [
+        "Moves an existing PHP dashboard to React.",
+        "Lets game operators verify user details, control access, and monitor points, currency, and account status."
+      ],
+      "technologies": ["React", "JavaScript", "Node.js", "MySQL"],
+      "sourceUrl": "https://irahulks.com/work"
+    },
+    {
+      "name": "Sarkari Filing",
+      "summary": "Responsive landing page for government form services.",
+      "features": [
+        "Organizes services with clear navigation and responsive page layouts.",
+        "Uses interactive dropdowns and animated transitions to guide visitors."
+      ],
+      "technologies": ["Next.js", "TypeScript", "CSS", "HTML"],
+      "sourceUrl": "https://irahulks.com/work"
+    }
+  ],
+  "github": {
+    "handle": "irahulk01",
+    "url": "https://github.com/irahulk01",
+    "publicRepositoryCount": 20,
+    "pinnedRepositories": [
+      {
+        "name": "Expecify-ai",
+        "url": "https://github.com/irahulk01/Expecify-ai"
+      },
+      {
+        "name": "devHubserver",
+        "url": "https://github.com/irahulk01/devHubserver"
+      },
+      {
+        "name": "map-bridge",
+        "url": "https://github.com/irahulk01/map-bridge"
+      },
+      {
+        "name": "personalPortfolio",
+        "url": "https://github.com/irahulk01/personalPortfolio",
+        "technologies": ["React", "TypeScript", "Tailwind CSS", "Framer Motion"]
+      }
+    ],
+    "portfolioLinkAtReview": {
+      "url": "https://github.com/irahulkumar1",
+      "httpStatus": 404
+    }
+  },
+  "socialProfiles": [
+    {
+      "platform": "LinkedIn",
+      "handle": "irahulk",
+      "displayName": "Rahul Kumar",
+      "url": "https://in.linkedin.com/in/irahulk",
+      "verification": "Linked from portfolio",
+      "publicPreview": {
+        "followersApproximate": 2000,
+        "connections": "500+"
+      }
+    },
+    {
+      "platform": "X",
+      "handle": "irahulkv",
+      "displayName": "Rahul Kumar",
+      "url": "https://x.com/irahulkv",
+      "verification": "Linked from portfolio",
+      "bio": "Software Engineer"
+    },
+    {
+      "platform": "Instagram",
+      "handle": "irahulks",
+      "displayName": "Rahul Sharma",
+      "url": "https://www.instagram.com/irahulks/",
+      "verification": "Linked from portfolio"
+    },
+    {
+      "platform": "Threads",
+      "handle": "irahulks",
+      "displayName": "Rahul Sharma",
+      "url": "https://www.threads.com/@irahulks",
+      "verification": "Public match, ownership unconfirmed"
+    },
+    {
+      "platform": "Snapchat",
+      "handle": "irahulks",
+      "displayName": "Rahul Sharma",
+      "url": "https://www.snapchat.com/%40snapchat/spotlight/W7_EDlXWTBiXAEEniNoMPwAAYZHBqcWhkem9sAaFUZ5r1AaFUZkN_AAAAAQ",
+      "verification": "Public match, ownership unconfirmed"
+    },
+    {
+      "platform": "YouTube",
+      "handle": "irahulks",
+      "displayName": "Rahul Kumar",
+      "url": "https://www.youtube.com/@irahulks",
+      "verification": "Public match, ownership unconfirmed"
+    },
+    {
+      "platform": "Freelancer",
+      "handle": "irahulkv",
+      "displayName": "Rahul",
+      "url": "https://www.freelancer.in/u/irahulkv",
+      "verification": "Public match, ownership unconfirmed"
+    }
+  ],
+  "sourceLinks": {
+    "portfolio": "https://irahulks.com/",
+    "about": "https://irahulks.com/about",
+    "resume": "https://irahulks.com/resume",
+    "selectedWork": "https://irahulks.com/work",
+    "contact": "https://irahulks.com/contact",
+    "linkedin": "https://in.linkedin.com/in/irahulk"
+  },
+  "presentation": {
+    "document": "Rahul Kumar - Public Profile.pages",
+    "pageSize": "US Letter",
+    "fonts": {
+      "display": "Georgia",
+      "body": "Helvetica Neue"
+    },
+    "colors": {
+      "text": "#172533",
+      "accent": "#006562",
+      "secondaryText": "#4C5E6C",
+      "divider": "#CADFDD"
+    },
+    "pages": [
+      {
+        "title": "Rahul Kumar",
+        "sections": ["profile", "experience", "education", "linkedin"]
+      },
+      {
+        "title": "Selected work",
+        "sections": ["projects"]
+      },
+      {
+        "title": "Online presence",
+        "sections": ["github", "socialProfiles", "sourceLinks"]
+      }
+    ]
+  },
+  "linkedin": {
+    "url": "https://in.linkedin.com/in/irahulk",
+    "experienceYearsMinimum": 4.5,
+    "focus": "Scalable, data-intensive applications",
+    "certifications": [
+      {
+        "name": "Full-stack web development course",
+        "issuer": "Udemy",
+        "issued": "2023-01",
+        "topics": ["HTML", "CSS", "JavaScript", "Node.js", "React", "MongoDB"]
+      },
+      {
+        "name": "The Complete JavaScript Course 2021",
+        "issuer": "Udemy",
+        "issued": "2021-03"
+      }
+    ],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "Full professional proficiency"
+      },
+      {
+        "language": "Hindi",
+        "proficiency": "Native or bilingual proficiency"
+      },
+      {
+        "language": "Bengali",
+        "proficiency": "Limited working proficiency"
+      }
+    ],
+    "sourceLimit": "The public preview truncates About and hides most role descriptions. Role titles and dates are drawn from the portfolio résumé."
+  }
+}

@@ -1,0 +1,223 @@
+.journeyLink {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 28px;
+  align-items: center;
+  span {
+    font:
+      13px "IBM Plex Mono",
+      monospace;
+    color: #ff9968;
+  }
+}
+#journey {
+  max-width: 1550px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 56% 38%;
+  gap: 6%;
+  border-bottom: 1px solid var(--rule);
+  .storyStage {
+    position: sticky;
+    align-self: start;
+    top: max(0px, calc(50svh - min(19vw, 32svh) - 62px));
+    z-index: 1;
+  }
+  .storyFrame {
+    position: relative;
+    aspect-ratio: 3/2;
+    width: min(calc(100% + min(5.4vw, 120px)), 96svh);
+    margin-left: calc(-1 * min(5.4vw, 120px));
+    mask-image:
+      linear-gradient(to right, black 84%, transparent),
+      linear-gradient(transparent, black 9%, black 87%, transparent);
+    mask-composite: intersect;
+  }
+  canvas,
+  .storyStill {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    background: center/cover no-repeat;
+  }
+  .storyCaption {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font:
+      12px "IBM Plex Mono",
+      monospace;
+    color: #bec7cf;
+    span {
+      color: #e7a47a;
+    }
+  }
+  .storyPause {
+    margin-left: auto;
+    padding: 0;
+    width: 38px;
+    height: 38px;
+    border: 0;
+    color: inherit;
+    justify-content: center;
+    &:hover {
+      color: var(--accent);
+      background: transparent;
+    }
+  }
+  .storyStops {
+    display: flex;
+    position: relative;
+    justify-content: space-around;
+    margin-top: 14px;
+    &::before {
+      content: "";
+      position: absolute;
+      inset: 7px 12.5% auto;
+      height: 1px;
+      background: linear-gradient(
+        to right,
+        var(--accent) var(--journey),
+        #405066 var(--journey)
+      );
+    }
+    button {
+      position: relative;
+      flex: 1;
+      flex-direction: column;
+      border: 0;
+      padding: 0;
+      gap: 2px;
+      color: var(--muted);
+      background: none;
+      font-size: 14px;
+      &::before {
+        content: "";
+        width: 9px;
+        height: 9px;
+        margin: 2px 0 5px;
+        background: #162338;
+        border: 1px solid #8fa1b5;
+        border-radius: 100%;
+      }
+      &:hover,
+      &[aria-current] {
+        color: var(--accent);
+        &::before {
+          background: var(--accent);
+          border-color: var(--accent);
+          box-shadow: 0 0 13px #ff884ca6;
+        }
+      }
+      small {
+        font-size: 10px;
+      }
+    }
+  }
+  article {
+    min-height: 82svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 48px 0;
+    line-height: 1.55;
+    & + article {
+      border-top: 1px solid var(--rule);
+    }
+    .kicker {
+      color: var(--accent);
+      font-size: 12px;
+    }
+    h3 {
+      display: block;
+      font-size: clamp(40px, 4.1vw, 78px);
+      line-height: 1.04;
+      letter-spacing: -0.067em;
+      margin: 18px 0 25px;
+    }
+    strong {
+      font-size: clamp(19px, 1.5vw, 30px);
+    }
+    small {
+      margin-top: 6px;
+      color: var(--muted);
+    }
+    p {
+      margin-top: 20px;
+      font-size: clamp(16px, 1.25vw, 23px);
+      line-height: 1.65;
+    }
+    a {
+      color: var(--accent);
+      margin-top: 16px;
+    }
+  }
+  @media (max-width: 850px) {
+    display: block;
+    .storyStage {
+      top: 0;
+      padding-top: 0;
+      box-shadow: 0 0 0 10vw #0d1521;
+      clip-path: inset(0 -10vw 0);
+      background: #0d1521;
+    }
+    .storyFrame {
+      width: min(calc(100% + 2 * clamp(24px, 5.4vw, 120px)), 54svh);
+      left: 50%;
+      margin-left: 0;
+      transform: translateX(-50%);
+      mask-image: linear-gradient(black 87%, transparent);
+    }
+    .storyCaption {
+      font-size: 10px;
+      gap: 9px;
+    }
+    .storyStops {
+      margin-top: 6px;
+    }
+    article {
+      min-height: 64svh;
+      padding: 34px 0;
+      scroll-margin-top: calc(35svh + 85px);
+    }
+  }
+  @media (max-height: 520px) {
+    .storyFrame {
+      width: 48svh;
+    }
+    .storyCaption {
+      font-size: 9px;
+      height: 28px;
+    }
+    .storyStops small {
+      display: none;
+    }
+    .storyStops {
+      margin-top: 2px;
+    }
+    .storyStage {
+      top: 0;
+    }
+  }
+}
+@media print {
+  #journey {
+    display: none;
+  }
+}
+.mapHint {
+  position: absolute;
+  pointer-events: none;
+  transform: translate(-50%, -155%);
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #0b111e;
+  color: #ffe9c8;
+  font:
+    12px "IBM Plex Mono",
+    monospace;
+}
